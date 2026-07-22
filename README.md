@@ -1,19 +1,19 @@
 # ECDSA-BSGS
 
-ECDSA-BSGS is a Python project focused on implementing and studying Baby-Step Giant-Step over elliptic-curve groups in educational and experimental settings.
+ECDSA-BSGS is a Python project focused on implementing and studying the Baby-Step Giant-Step algorithm over elliptic-curve groups, in educational and experimental settings.
 
 ## Overview
 
 This repository currently contains a small educational scaffold for elliptic-curve arithmetic and a toy Baby-Step Giant-Step demonstration on a small curve.
 
-The project is intended for learning, testing, and code organization. It is not presented as a production cryptographic recovery tool.
+The project is intended for learning, testing, and code organization. It is not presented as a production-grade cryptographic recovery tool.
 
 ## Features
 
 - Elliptic-curve point representation and point-at-infinity support
 - Point addition, point negation, and scalar multiplication
 - Toy Baby-Step Giant-Step demonstration on a small curve
-- Basic unit tests with `pytest`
+- Basic unit tests with pytest
 - Simple project layout for future refactoring and experimentation
 
 ## Installation
