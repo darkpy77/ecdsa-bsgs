@@ -1,65 +1,66 @@
 # ECDSA-BSGS
 
-ECDSA-BSGS is a Python project focused on implementing the Baby-Step Giant-Step algorithm for solving the elliptic curve discrete logarithm problem in research and educational contexts.
+ECDSA-BSGS is a Python project focused on implementing and studying Baby-Step Giant-Step over elliptic-curve groups in educational and experimental settings.
 
 ## Overview
 
-The goal of this project is to provide a clear and practical implementation of Baby-Step Giant-Step for elliptic curve cryptography, with special attention to the SECP256K1 curve used in Bitcoin-related systems.
+This repository currently contains a small educational scaffold for elliptic-curve arithmetic and a toy Baby-Step Giant-Step demonstration on a small curve.
 
-This repository is intended for experimentation, algorithm study, and performance testing. It is not intended to be presented as a production-grade cryptographic recovery tool.
+The project is intended for learning, testing, and code organization. It is not presented as a production cryptographic recovery tool.
 
 ## Features
 
-- Baby-Step Giant-Step implementation for elliptic curve discrete logarithm problems
-- Focus on the SECP256K1 curve
-- Python-based code for readability and experimentation
-- Modular structure for future optimizations and testing
-- Intended support for Bitcoin-style public key workflows
+- Elliptic-curve point representation and point-at-infinity support
+- Point addition, point negation, and scalar multiplication
+- Toy Baby-Step Giant-Step demonstration on a small curve
+- Basic unit tests with `pytest`
+- Simple project layout for future refactoring and experimentation
 
 ## Installation
 
-Clone the repository and install the required dependencies:
+Clone the repository and create a virtual environment:
 
 ```bash
-git clone https://github.com/darkpy77/ecdsa-bsgs.git
+git clone git@github.com:darkpy77/ecdsa-bsgs.git
 cd ecdsa-bsgs
-pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 ```
 
 ## Usage
 
-Example:
+Run the educational demo:
 
 ```bash
-python main.py --help
+python main.py
 ```
 
-Once the project code is added, this section should include real command-line examples, input formats, and expected outputs.
+Run the test suite:
+
+```bash
+python -m pytest -q
+```
 
 ## Project Structure
 
-A suggested initial structure for the repository is:
-
 ```text
 ecdsa-bsgs/
-├── src/
-├── tests/
+├── main.py
 ├── requirements.txt
 ├── README.md
-└── main.py
+├── .gitignore
+├── src/
+│   ├── __init__.py
+│   ├── curve.py
+│   └── toy_bsgs.py
+└── tests/
+    └── test_curve.py
 ```
-
-## Development Goals
-
-- Implement core elliptic curve arithmetic
-- Add Baby-Step Giant-Step search logic
-- Support SECP256K1 parameters
-- Add tests and benchmarks
-- Improve performance with future optimizations
 
 ## Status
 
-This project is currently in an early development stage.
+This project is currently in an early educational prototype stage.
 
 ## Disclaimer
 
